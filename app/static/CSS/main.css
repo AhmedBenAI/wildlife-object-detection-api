@@ -1,0 +1,23 @@
+/* ---------------- Abstracts ---------------- */
+/* Define variables and reusable mixins */
+@import "abstracts/_variables.css";   /* Global CSS variables like colors, spacing, fonts */
+@import "abstracts/_mixins.css";      /* Reusable CSS functions like media queries or utility styles */
+
+/* ---------------- Base Styles ---------------- */
+/* Foundation styles for consistent base appearance */
+@import "base/_animations.css";       /* Keyframe animations and transition styles */
+@import "base/_base.css";             /* CSS reset and general global styles (e.g. body, html) */
+@import "base/typography.css";        /* Font styles, headings, text classes */
+
+/* ---------------- Components ---------------- */
+/* UI components and elements */
+@import "components/_loader.css";     /* Styles for loading spinners or progress indicators */
+@import "components/_card.css";       /* Card layout styles for content containers */
+@import "components/_label.css";      /* Label styles used with forms or tags */
+@import "components/_button.css";     /* Button designs and interaction states */
+@import "components/_image.css";      /* Image container and responsive image styles */
+
+/* ---------------- Layout ---------------- */
+/* Layout utilities for structure and alignment */
+@import "layout/_flex.css";           /* Flexbox layout helpers and utilities */
+@import "layout/_grid.css";           /* Grid layout styles for responsive design */

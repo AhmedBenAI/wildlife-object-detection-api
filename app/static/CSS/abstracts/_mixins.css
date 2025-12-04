@@ -1,0 +1,32 @@
+.invisible {
+  display: none !important;
+}
+.animation-left {
+  animation-name: moveInLeft;
+  animation-duration: 1s;
+  animation-timing-function: ease-out;
+}
+.animation-right {
+  animation-name: moveInRight;
+  animation-duration: 1s;
+  animation-timing-function: ease-out;
+}
+.animation-bottom {
+  animation-name: moveInBottom;
+  animation-duration: 1s;
+  animation-timing-function: ease-out;
+}
+.no-shadow {
+  box-shadow: none;
+}
+.margin-top {
+  margin-top: 3rem;
+}
+.no-space {
+  gap: 0rem;
+  justify-content: start;
+}
+.small-gap {
+  gap: 2rem;
+  justify-content: start;
+}

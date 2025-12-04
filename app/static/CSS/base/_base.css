@@ -1,0 +1,27 @@
+/* Reset and Box Sizing */
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: inherit;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    box-sizing: border-box;
+    width: 99vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Text Selection Styling */
+::selection {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}

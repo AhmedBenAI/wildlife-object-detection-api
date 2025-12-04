@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Upload Image</title>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='CSS/main.css') }}"
+    />
+  </head>
+  <body>
+    <div id="page" class="margin-top flex-list">
+      <div class="heading">
+        <h3 class="heading-secondary">Upload Image</h3>
+      </div>
+      <div>
+        <form
+          action="upload"
+          method="post"
+          class="flex-list"
+          enctype="multipart/form-data"
+        >
+          <input type="file" name="file" id="inputFile1" class="file-input" />
+          <label for="inputFile1" class="btn btn--green" id="selectImageBtn">Choose Image</label>
+          <p id="error-message" class="error-text invisible"></p>
+          <input
+            type="submit"
+            value="Upload"
+            id="uploadBtn"
+            class="invisible btn btn--orange animation-bottom"
+          />
+          <div id="image" class="image-container invisible animation-bottom"></div>
+        </form>
+      </div>
+    </div>
+    <div id="loading-screen" class="invisible loading">
+      <div class="loader"></div>
+    </div>
+  </body>
+</html>

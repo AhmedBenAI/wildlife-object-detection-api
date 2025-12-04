@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inference Results</title>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='CSS/main.css') }}"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="margin-top flex-list">
+      <p class="heading-secondary">Your image has been processed</p>
+      <div class="grid-wrapper">
+        <a class="btn btn--green left" href="{{ url_for('metrics') }}">
+          Metrics
+        </a>
+        <a href="{{ url_for('index') }}" class="btn btn--green center">
+          <i class="fas fa-home"></i>
+        </a>
+        <a
+          class="btn btn--orange right"
+          href="{{ url_for('serve_uploaded_file', filename=image_filename) }}"
+          download
+        >
+          Download Processed Image
+        </a>
+      </div>
+      <div class="flex-row">
+        <div class="flex-list">
+          <div class="no-shadow card animation-left">
+            <div class="card-inner">
+              <div class="card-side">
+                <img
+                  class="image"
+                  src="{{ url_for('serve_image', filename=original_filename) }}"
+                  alt="Original Image"
+                />
+              </div>
+              <div class="card-side card-back">
+                <div class="metrics-list">
+                  <h3>Detections</h3>
+                  <ul class="lastImageDetections"></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <h3 class="heading-secondary animation-bottom">Original</h3>
+        </div>
+        <div class="flex-list">
+          <div class="no-shadow card animation-right">
+            <div class="card-inner">
+              <div class="card-side">
+                <img
+                  class="image"
+                  src="{{ url_for('serve_uploaded_file', filename=image_filename) }}"
+                  alt="Processed Image"
+                />
+                <svg class="curved-label-left" viewBox="0 0 100 100">
+                  <path id="curve" d="M 0,100 A 50,50 0 0,1 50,0" fill="none" />
+                  <text>
+                    <textPath href="#curve" startOffset="25%" textLength="140">
+                      Hover over the image →
+                    </textPath>
+                  </text>
+                </svg>
+              </div>
+              <div class="card-side card-back">
+                <div class="metrics-list">
+                  <h3>Detections</h3>
+                  <ul class="lastImageDetections"></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <h3 class="heading-secondary_orange animation-bottom">Processed</h3>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
