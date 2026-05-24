@@ -194,7 +194,7 @@ To retrain:
 
 ## 10. Credits
 
-Developed by **Ahmed Ben AI**
+Developed by **Ahmed Bendimered**
 
 Built with:
 
